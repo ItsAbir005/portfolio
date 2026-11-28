@@ -47,5 +47,7 @@ export const socials = [
   { name: 'LeetCode', url: 'https://leetcode.com/u/Abir08/' },
   { name: 'Codeforces', url: 'https://codeforces.com/profile/maityabir040' },
   { name: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/profile/abirma2scl' },
+  { name: 'Email', url: 'mailto:abirmaity44@gmail.com' },
+  { name: 'Resume', url: 'https://drive.google.com/file/d/1Fdv3UyySopQND_cUD9zgMYtByuigzgNN/view?usp=drive_link' },
 ];
 export const aboutSections = ['Journal', 'Education', 'Experience', 'Achievements', 'Contact', 'Services', 'Process'];
