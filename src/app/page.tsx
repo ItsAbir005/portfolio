@@ -44,23 +44,23 @@ export default function Home() {
 
   const closeMenu = () => setMobileOpen(false);
   return (
-    <main className="min-h-screen overflow-hidden bg-[#080b12] text-[#f4f5f7] selection:bg-cyan-300 selection:text-slate-950">
+    <main className="voxel-world min-h-screen overflow-hidden bg-[#101a22] text-[#f4f5f7] selection:bg-lime-300 selection:text-slate-950">
       <div className="pointer-events-none fixed inset-0 z-0 opacity-40" aria-hidden="true">
         <div className="absolute -left-40 top-20 h-96 w-96 rounded-full bg-cyan-500/10 blur-[120px]" />
         <div className="absolute -right-40 top-[38rem] h-96 w-96 rounded-full bg-violet-500/10 blur-[120px]" />
         <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.025)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
       </div>
 
-      <header className="fixed top-0 z-50 w-full border-b border-white/[0.07] bg-[#080b12]/80 backdrop-blur-xl">
+      <header className="voxel-nav fixed top-0 z-50 w-full border-b border-white/[0.07] bg-[#101a22]/90 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
           <a href="#home" className="group flex items-center gap-3" onClick={closeMenu}>
-            <span className="grid h-10 w-10 place-items-center rounded-xl border border-cyan-300/30 bg-cyan-300/10 font-mono text-sm font-bold text-cyan-200">AM</span>
+            <span className="voxel-logo grid h-10 w-10 place-items-center border-2 border-[#b3d96c] bg-[#527c35] font-mono text-sm font-bold text-white shadow-[3px_3px_0_#243d2b]">AM</span>
             <span className="text-sm font-semibold tracking-wide">ABIR MAITY<span className="ml-1 text-cyan-300">.</span></span>
           </a>
           <div className="hidden items-center gap-8 md:flex">
             {[["Services", "#services"], ["Work", "#work"], ["About", "#about"], ["Contact", "#contact"]].map(([label, href]) => <a key={label} href={href} className="text-sm text-slate-400 transition hover:text-white">{label}</a>)}
           </div>
-          <a href="#contact" className="hidden items-center gap-2 rounded-full bg-cyan-300 px-5 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-200 md:flex">Let's talk <ArrowUpRight size={16} /></a>
+          <a href="#contact" className="voxel-button hidden items-center gap-2 bg-[#83b94b] px-5 py-3 text-sm font-bold text-[#172516] transition hover:-translate-y-1 md:flex">Let's talk <ArrowUpRight size={16} /></a>
           <button aria-label="Toggle navigation" onClick={() => setMobileOpen(!mobileOpen)} className="rounded-lg border border-white/10 p-2 text-slate-200 md:hidden">{mobileOpen ? <X size={20}/> : <Menu size={20}/>}</button>
         </nav>
         {mobileOpen && <div className="border-t border-white/10 bg-[#0b1019] px-5 py-4 md:hidden">{[["Services", "#services"], ["Work", "#work"], ["About", "#about"], ["Contact", "#contact"]].map(([label, href]) => <a key={label} href={href} onClick={closeMenu} className="block border-b border-white/5 py-3 text-sm text-slate-300">{label}</a>)}</div>}
@@ -74,8 +74,8 @@ export default function Home() {
             <h1 className="max-w-4xl text-5xl font-semibold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">I build digital products that <span className="bg-gradient-to-r from-cyan-200 via-sky-300 to-violet-300 bg-clip-text text-transparent">move businesses forward.</span></h1>
             <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-400">Freelance Full-Stack Developer specializing in AI-powered applications, SaaS platforms and e-commerce experiences. From the first idea to a polished, working product.</p>
             <div className="mt-10 flex flex-wrap gap-4">
-              <a href="#contact" className="inline-flex items-center gap-3 rounded-full bg-cyan-300 px-7 py-4 text-sm font-bold text-slate-950 transition hover:-translate-y-1 hover:bg-cyan-200">Start a project <ArrowUpRight size={17}/></a>
-              <a href="#work" className="inline-flex items-center gap-3 rounded-full border border-white/15 px-7 py-4 text-sm font-semibold text-white transition hover:border-cyan-200/50 hover:bg-white/5">Explore my work <ArrowDown size={16}/></a>
+              <a href="#contact" className="voxel-button inline-flex items-center gap-3 bg-[#83b94b] px-7 py-4 text-sm font-bold text-[#172516] transition hover:-translate-y-1 hover:bg-[#a4d36a]">Start a project <ArrowUpRight size={17}/></a>
+              <a href="#work" className="voxel-outline inline-flex items-center gap-3 border-2 border-[#8ca78a] px-7 py-4 text-sm font-semibold text-white transition hover:-translate-y-1 hover:bg-white/5">Explore my work <ArrowDown size={16}/></a>
             </div>
             <div className="mt-14 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-slate-500">
               <a className="inline-flex items-center gap-2 transition hover:text-white" href="https://github.com/ItsAbir005" target="_blank" rel="noreferrer"><Github size={17}/> GitHub</a>
@@ -83,22 +83,23 @@ export default function Home() {
               <a className="inline-flex items-center gap-2 transition hover:text-white" href="https://leetcode.com/u/Abir08/" target="_blank" rel="noreferrer"><Code2 size={17}/> LeetCode</a>
             </div>
           </motion.div>
-          <motion.div initial={{ opacity: 0, scale: .92, rotate: 2 }} animate={{ opacity: 1, scale: 1, rotate: 0 }} transition={{ duration: .8, delay: .15 }} className="relative mx-auto w-full max-w-md">
-            <div className="absolute -inset-5 rounded-[2rem] bg-gradient-to-br from-cyan-400/20 via-transparent to-violet-500/20 blur-2xl" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-[#101722] p-7 shadow-2xl shadow-black/40">
-              <div className="mb-9 flex items-center justify-between"><div className="flex gap-2"><span className="h-2.5 w-2.5 rounded-full bg-rose-400/80"/><span className="h-2.5 w-2.5 rounded-full bg-amber-300/80"/><span className="h-2.5 w-2.5 rounded-full bg-emerald-300/80"/></div><span className="font-mono text-[10px] tracking-[.2em] text-slate-600">DEVELOPER_PROFILE.EXE</span></div>
-              <div className="font-mono text-sm leading-8">
-                <div className="text-slate-500">// A little about my work</div>
-                <div><span className="text-violet-300">const</span> <span className="text-cyan-200">developer</span> = {"{"}</div>
-                <div className="pl-5"><span className="text-slate-400">name:</span> <span className="text-emerald-200">"Abir Maity"</span>,</div>
-                <div className="pl-5"><span className="text-slate-400">role:</span> <span className="text-emerald-200">"Full-Stack Developer"</span>,</div>
-                <div className="pl-5"><span className="text-slate-400">focus:</span> [</div>
-                <div className="pl-10 text-amber-200">"AI Applications",</div><div className="pl-10 text-amber-200">"SaaS & E-commerce",</div><div className="pl-10 text-amber-200">"Backend Systems"</div>
-                <div className="pl-5">],</div><div className="pl-5"><span className="text-slate-400">mindset:</span> <span className="text-emerald-200">"Build. Ship. Improve."</span></div><div>{"};"}</div>
-              </div>
-              <div className="mt-9 flex items-center justify-between border-t border-white/10 pt-5"><div><div className="text-2xl font-semibold">12<span className="text-cyan-300">+</span></div><div className="mt-1 text-xs text-slate-500">Selected projects</div></div><div><div className="text-2xl font-semibold">811</div><div className="mt-1 text-xs text-slate-500">LeetCode solved*</div></div><div><div className="text-2xl font-semibold">3</div><div className="mt-1 text-xs text-slate-500">Coding profiles</div></div></div>
-              <p className="mt-4 text-[10px] text-slate-600">*Coding statistics shared in November 2026.</p>
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, delay: .15 }} className="relative mx-auto w-full max-w-[560px]">
+            <div className="voxel-scene relative h-[470px] overflow-hidden rounded-sm border-4 border-[#283b36]">
+              <div className="voxel-sun"/>
+              <div className="voxel-cloud cloud-one"/><div className="voxel-cloud cloud-two"/>
+              <div className="voxel-mountain mountain-back"/><div className="voxel-mountain mountain-front"/>
+              <div className="voxel-ground"/>
+              <div className="voxel-platform"><span>ABIR'S WORLD</span></div>
+              <div className="voxel-tree tree-left"><i/><b/><em/></div>
+              <div className="voxel-tree tree-right"><i/><b/><em/></div>
+              <div className="voxel-cube cube-diamond"><i/><b/><em/></div>
+              <div className="voxel-cube cube-grass"><i/><b/><em/></div>
+              <div className="voxel-character"><div className="character-head"><span/></div><div className="character-body"/><div className="character-leg leg-one"/><div className="character-leg leg-two"/></div>
+              <div className="voxel-sign"><span>PLAYER 001</span><strong>FULL-STACK BUILDER</strong><small>STATUS: ONLINE</small></div>
+              <div className="voxel-hotbar"><span className="selected">⌘</span><span>◈</span><span>▦</span><span>✦</span><span>▣</span><span>⚒</span><span>◇</span><span>▤</span><span>+</span></div>
+              <div className="voxel-coordinate">X: 28&nbsp;&nbsp; Y: 64&nbsp;&nbsp; Z: 11</div>
             </div>
+            <div className="mt-5 flex items-center justify-between gap-3 font-mono text-[10px] uppercase tracking-[.18em] text-emerald-200/70"><span>▰ WORLD LOADED</span><span>BUILDING DIGITAL WORLDS SINCE 2023</span></div>
           </motion.div>
         </div>
       </section>
@@ -106,7 +107,7 @@ export default function Home() {
       <section id="services" className="relative z-10 scroll-mt-28 border-y border-white/[0.07] bg-white/[0.02] py-24">
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-14 max-w-2xl"><p className="mb-4 font-mono text-xs tracking-[.25em] text-cyan-300">WHAT I CAN DO FOR YOU</p><h2 className="text-4xl font-semibold tracking-tight sm:text-5xl">Services built around <span className="text-slate-500">your goals.</span></h2><p className="mt-5 leading-7 text-slate-400">Flexible freelance development support—from a focused feature to a complete product build.</p></div>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{services.map(({icon: Icon,title,text},i)=><motion.div key={title} initial="hidden" whileInView="visible" viewport={{once:true,amount:.2}} variants={fade} transition={{delay:i*.04}} className="group rounded-2xl border border-white/[0.08] bg-[#0d131e] p-7 transition hover:-translate-y-1 hover:border-cyan-200/30"><div className="mb-8 grid h-12 w-12 place-items-center rounded-xl border border-cyan-200/15 bg-cyan-200/[0.07] text-cyan-200"><Icon size={22}/></div><h3 className="mb-3 text-xl font-semibold">{title}</h3><p className="text-sm leading-7 text-slate-400">{text}</p></motion.div>)}</div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{services.map(({icon: Icon,title,text},i)=><motion.div key={title} initial="hidden" whileInView="visible" viewport={{once:true,amount:.2}} variants={fade} transition={{delay:i*.04}} className="voxel-card group border border-white/[0.08] bg-[#0d131e] p-7 transition hover:-translate-y-1 hover:border-lime-200/40"><div className="mb-8 grid h-12 w-12 place-items-center rounded-xl border border-cyan-200/15 bg-cyan-200/[0.07] text-cyan-200"><Icon size={22}/></div><h3 className="mb-3 text-xl font-semibold">{title}</h3><p className="text-sm leading-7 text-slate-400">{text}</p></motion.div>)}</div>
         </div>
       </section>
 
@@ -114,8 +115,8 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 lg:px-8">
           <div className="mb-12 flex flex-col justify-between gap-7 lg:flex-row lg:items-end"><div className="max-w-2xl"><p className="mb-4 font-mono text-xs tracking-[.25em] text-cyan-300">SELECTED WORK</p><h2 className="text-4xl font-semibold tracking-tight sm:text-5xl">Products, platforms <span className="text-slate-500">& experiments.</span></h2><p className="mt-5 leading-7 text-slate-400">A selection of projects demonstrating end-to-end product development, AI integrations and backend engineering.</p></div><span className="font-mono text-sm text-slate-500">{String(visibleProjects.length).padStart(2,"0")} PROJECTS SHOWN</span></div>
           <div className="mb-9 flex flex-wrap gap-2">{categories.map(c=><button key={c} onClick={()=>setFilter(c)} className={`rounded-full border px-4 py-2 text-xs font-medium transition ${filter===c?"border-cyan-200 bg-cyan-200 text-slate-950":"border-white/10 bg-white/[0.03] text-slate-400 hover:border-white/25 hover:text-white"}`}>{c}</button>)}</div>
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">{visibleProjects.map((project,i)=><motion.article key={project.number} layout initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.15}} transition={{duration:.4,delay:(i%3)*.05}} className="group flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0d131e] transition hover:-translate-y-1 hover:border-cyan-200/30">
-            <div className="relative flex h-48 items-end justify-between overflow-hidden border-b border-white/[0.06] bg-[radial-gradient(circle_at_20%_20%,rgba(34,211,238,.16),transparent_45%),radial-gradient(circle_at_80%_80%,rgba(139,92,246,.16),transparent_42%),#101a29] p-6"><span className="font-mono text-5xl font-bold text-white/[0.09]">{project.number}</span><span className="rounded-full border border-white/10 bg-black/20 px-3 py-1.5 text-[10px] uppercase tracking-[.18em] text-cyan-100">{project.category}</span><div className="absolute right-7 top-7 grid h-12 w-12 place-items-center rounded-xl border border-white/10 bg-white/[0.05] text-cyan-100"><Layers3 size={22}/></div></div>
+          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">{visibleProjects.map((project,i)=><motion.article key={project.number} layout initial={{opacity:0,y:20}} whileInView={{opacity:1,y:0}} viewport={{once:true,amount:.15}} transition={{duration:.4,delay:(i%3)*.05}} className="voxel-card group flex flex-col overflow-hidden border border-white/[0.08] bg-[#0d131e] transition hover:-translate-y-1 hover:border-lime-200/40">
+            <div className="voxel-project-art relative flex h-48 items-end justify-between overflow-hidden border-b border-white/[0.06] p-6"><span className="font-mono text-5xl font-bold text-white/[0.09]">{project.number}</span><span className="rounded-full border border-white/10 bg-black/20 px-3 py-1.5 text-[10px] uppercase tracking-[.18em] text-cyan-100">{project.category}</span><div className="absolute right-7 top-7 grid h-12 w-12 place-items-center rounded-xl border border-white/10 bg-white/[0.05] text-cyan-100"><Layers3 size={22}/></div></div>
             <div className="flex flex-1 flex-col p-6"><h3 className="text-xl font-semibold leading-snug">{project.title}</h3><p className="mt-3 flex-1 text-sm leading-7 text-slate-400">{project.description}</p><div className="mt-6 flex flex-wrap gap-2">{project.stack.map(s=><span key={s} className="rounded-md border border-white/[0.07] bg-white/[0.03] px-2.5 py-1 text-[10px] text-slate-400">{s}</span>)}</div><div className="mt-7 flex items-center gap-5 border-t border-white/[0.07] pt-5">{project.live&&<a href={project.live} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-xs font-semibold text-cyan-200 transition hover:text-white">Live preview <ArrowUpRight size={14}/></a>}<a href={project.repo} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 transition hover:text-white"><Github size={14}/> Source code <ArrowUpRight size={13}/></a></div></div>
           </motion.article>)}</div>
         </div>
