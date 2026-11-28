@@ -1,26 +1,56 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-
 @custom-variant dark (&:is(.dark *));
 
-:root {
-  color-scheme: dark;
-  --background: #080b12;
-  --foreground: #f4f5f7;
-}
-
+:root { color-scheme: dark; --background: #101a22; --foreground: #f4f5f7; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
-body {
-  margin: 0;
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-::selection { background: #a5f3fc; color: #082f49; }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+::selection { background: #b5e66c; color: #172516; }
 a { text-decoration: none; }
 button { cursor: pointer; }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
-}
+.voxel-world { background: #101a22; }
+.voxel-nav { box-shadow: 0 4px 0 rgba(0,0,0,.2); }
+.voxel-button { border: 2px solid #c4e68a; border-radius: 2px; box-shadow: 4px 4px 0 #304b2c; image-rendering: pixelated; }
+.voxel-button:active { transform: translate(3px,3px); box-shadow: 1px 1px 0 #304b2c; }
+.voxel-outline { border-radius: 2px; box-shadow: 4px 4px 0 #273d36; }
+.voxel-card { border-radius: 3px; box-shadow: 5px 5px 0 rgba(0,0,0,.35); }
+.voxel-card:hover { box-shadow: 7px 7px 0 rgba(0,0,0,.42); }
+.voxel-scene { background: linear-gradient(#79c7df 0%,#b5e0ce 57%,#80a85b 57%,#456d3b 100%); box-shadow: 9px 9px 0 rgba(0,0,0,.35); image-rendering: pixelated; }
+.voxel-sun { position:absolute; width:58px;height:58px;top:48px;right:64px;background:#ffe99a;box-shadow:0 0 0 9px rgba(255,233,154,.15); }
+.voxel-cloud { position:absolute;height:17px;width:90px;background:#eef7e8;box-shadow:18px -14px 0 -1px #eef7e8,38px 0 0 #eef7e8,55px -9px 0 -2px #eef7e8;opacity:.85; }
+.cloud-one { top:80px;left:40px; }.cloud-two { top:145px;right:65px;transform:scale(.65); }
+.voxel-mountain { position:absolute;bottom:35%;width:0;height:0;border-left:140px solid transparent;border-right:140px solid transparent;border-bottom:180px solid #668b83;filter:drop-shadow(0 8px 0 rgba(37,73,66,.15)); }
+.mountain-back {left:15%;transform:scale(.85);border-bottom-color:#8aaca0;}
+.mountain-front {right:-20px;border-bottom-color:#567d72;}
+.voxel-ground { position:absolute;bottom:0;left:0;right:0;height:35%;background:repeating-linear-gradient(90deg,rgba(28,62,36,.16) 0 28px,transparent 28px 56px),linear-gradient(#78a94e 0 18%,#6b9842 18% 100%);border-top:8px solid #a3cc68; }
+.voxel-platform { position:absolute;bottom:76px;left:50%;transform:translateX(-50%);width:68%;height:34px;background:#a4b18c;border:5px solid #647a58;box-shadow:0 13px 0 #495e3f,0 19px 0 rgba(0,0,0,.2);display:grid;place-items:center;color:#263a29;font: bold 10px monospace;letter-spacing:3px; }
+.voxel-tree { position:absolute;bottom:108px;width:65px;height:130px; }
+.voxel-tree:before {content:"";position:absolute;bottom:0;left:26px;width:17px;height:55px;background:#805b3b;box-shadow:5px 4px 0 #65472f;}
+.voxel-tree i,.voxel-tree b,.voxel-tree em {position:absolute;display:block;background:#477f43;border:5px solid #32613a;width:54px;height:42px;left:4px;top:24px;box-shadow:5px 5px 0 rgba(30,70,36,.25);}
+.voxel-tree b {top:0;left:15px;background:#5c994a;}.voxel-tree em {top:48px;left:0;width:38px;height:30px;background:#548d43;}
+.tree-left {left:9%;transform:scale(.8);}.tree-right {right:8%;transform:scale(1.1);}
+.voxel-cube {position:absolute;width:44px;height:44px;transform:rotate(-30deg) skew(2deg,2deg);bottom:124px;left:25%;background:#76b84a;box-shadow:6px 6px 0 #345b32,12px 12px 0 rgba(0,0,0,.18);}
+.voxel-cube i,.voxel-cube b,.voxel-cube em {position:absolute;display:block;background:#a5d36b;}
+.voxel-cube i {width:44px;height:13px;top:-13px;left:5px;transform:skew(-45deg);background:#c4e78b;}
+.voxel-cube b {width:13px;height:44px;right:-13px;top:-7px;transform:skewY(-45deg);background:#4b8b3c;}
+.cube-diamond {left:72%;bottom:148px;background:#39c8c1;box-shadow:6px 6px 0 #147c82,12px 12px 0 rgba(0,0,0,.18);}
+.cube-diamond i {background:#a4f5e9;}.cube-diamond b {background:#208f9c;}
+.voxel-character {position:absolute;bottom:112px;left:48%;width:46px;height:92px;transform:translateX(-50%);filter:drop-shadow(5px 5px 0 rgba(0,0,0,.2));}
+.character-head {position:absolute;top:0;left:5px;width:36px;height:34px;background:#c88d62;border:4px solid #8a5a42;box-shadow:inset -7px -5px 0 #ae714f;}
+.character-head span {position:absolute;top:13px;left:6px;width:5px;height:5px;background:#27313a;box-shadow:14px 0 #27313a,7px 8px 0 -1px #8d4f43;}
+.character-body {position:absolute;top:34px;left:3px;width:40px;height:34px;background:#347e9b;border:4px solid #24566c;}
+.character-leg {position:absolute;top:66px;width:16px;height:26px;background:#35475e;border:3px solid #253449;}
+.leg-one {left:4px;}.leg-two {right:3px;}
+.voxel-sign {position:absolute;right:20px;top:205px;padding:10px 12px;background:#273b31;border:3px solid #91ad6a;box-shadow:4px 4px 0 rgba(0,0,0,.25);display:flex;flex-direction:column;gap:5px;font-family:monospace;}
+.voxel-sign span {font-size:8px;color:#b7d985;letter-spacing:2px;}.voxel-sign strong {font-size:10px;color:#fff;}.voxel-sign small {font-size:8px;color:#9edc9b;}
+.voxel-hotbar {position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:3px;padding:4px;background:#252d31;border:3px solid #69746b;box-shadow:3px 3px 0 rgba(0,0,0,.3);}
+.voxel-hotbar span {width:29px;height:29px;display:grid;place-items:center;background:#4c5551;border:2px solid #89918a;color:#d9e4d7;font-size:16px;}
+.voxel-hotbar .selected {outline:3px solid #e3e8d2;background:#687d58;}
+.voxel-coordinate {position:absolute;top:14px;left:14px;color:#f5fff0;text-shadow:2px 2px #294333;font:9px monospace;letter-spacing:1px;}
+.voxel-project-art {background:linear-gradient(135deg,#9bd36a,#5a9b54 45%,#315b45);image-rendering:pixelated;}
+.voxel-project-art:before {content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49%,rgba(255,255,255,.08) 50%,transparent 51%),linear-gradient(transparent 49%,rgba(0,0,0,.08) 50%,transparent 51%);background-size:32px 32px;opacity:.5;}
+.voxel-project-art:after {content:"";position:absolute;right:22%;top:28%;width:65px;height:65px;background:#3db6ae;box-shadow:12px 12px 0 #267e79,24px 24px 0 #205b55,-42px 42px 0 #b7d66b,-54px 54px 0 #739d45;transform:rotate(45deg);opacity:.9;}
+.voxel-project-art > span,.voxel-project-art > div {z-index:1;}
+@media(max-width:640px) { .voxel-scene {height:390px;} .voxel-sign {right:9px;top:180px;transform:scale(.82);transform-origin:right top;} .voxel-tree.tree-left {left:1%;} .voxel-tree.tree-right {right:0;} .voxel-hotbar span {width:23px;height:25px;} .voxel-coordinate {font-size:8px;} }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after {scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;} }
