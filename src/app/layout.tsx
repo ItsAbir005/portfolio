@@ -1,31 +1,20 @@
 import type { Metadata } from "next";
-import { Inconsolata } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/Navbar";
-
-
-const inconsolata = Inconsolata({
-  weight: ["400", "700", "900"]
-});
 
 export const metadata: Metadata = {
-  title: "Abir Maity",
-  description: "Abir Maity's Portfolio Website",
+  title: "Abir Maity | Freelance Full-Stack Developer",
+  description: "Freelance Full-Stack Developer building AI-powered applications, SaaS platforms, e-commerce products and backend systems.",
+  openGraph: {
+    title: "Abir Maity | Freelance Full-Stack Developer",
+    description: "AI applications, SaaS, e-commerce and full-stack product development.",
+    type: "website",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body
-        className={`${inconsolata.className} antialiased`}
-      >
-        <Navbar />
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
