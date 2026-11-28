@@ -1,0 +1,10 @@
+{
+  "description": "Prepares imported projects for Figma Make deployment by configuring setup and preview workflows and verifying deployment readiness.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
