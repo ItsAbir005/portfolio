@@ -50,4 +50,4 @@ export const socials = [
   { name: 'Email', url: 'mailto:abirmaity44@gmail.com' },
   { name: 'Resume', url: 'https://drive.google.com/file/d/1Fdv3UyySopQND_cUD9zgMYtByuigzgNN/view?usp=drive_link' },
 ];
-export const aboutSections = ['Journal', 'Education', 'Experience', 'Achievements', 'Contact', 'Services', 'Process'];
+export const aboutSections = ['Education', 'Experience', 'Achievements', 'Contact', 'Services'];
