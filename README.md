@@ -1,80 +1,131 @@
 # Abir Maity
 
-**Full-Stack Developer · AI Applications · SaaS & E-commerce**
+**Freelance Full-Stack Developer | AI Applications | SaaS & E-commerce**
 
-I build practical web products that bring together thoughtful user experiences, reliable backends, and useful AI capabilities. My work spans full-stack applications, e-commerce platforms, APIs, analytics dashboards, real-time features, and voice-first prototypes.
+I help founders, startups, and businesses turn ideas into reliable web products. I work across frontend, backend, databases, third-party integrations, and AI-powered features—with a focus on clear communication, practical architecture, and maintainable delivery.
 
-## What I can help you build
+**Need a web app, SaaS product, e-commerce platform, API, dashboard, or AI integration?** Let's discuss your project.
 
-- **Full-stack web applications** — responsive interfaces, authentication, dashboards, and end-to-end product workflows
-- **AI-powered products** — LLM integrations, AI assistants, workflow automation, and context-aware product features
-- **E-commerce platforms** — storefronts, admin tools, checkout, payments, and delivery workflows
-- **Backend and API systems** — REST and GraphQL APIs, database design, authentication, and integrations
-- **Real-time applications** — live updates, event-driven workflows, and WebSocket features
-- **Voice AI prototypes** — speech interfaces, tool-calling workflows, and conversational experiences
+## Freelance development services
 
-## Selected projects
+- **Custom web application development** — responsive interfaces, authentication, user roles, dashboards, and complete product workflows
+- **AI integration & automation** — LLM-powered assistants, document workflows, intelligent search, and business automation
+- **E-commerce development** — storefronts, product/catalog management, checkout, payment integration, and order workflows
+- **Backend & API development** — REST/GraphQL APIs, database design, authentication, integrations, and performance improvements
+- **Real-time features** — WebSockets, live notifications, event-driven workflows, and collaboration features
+- **Voice AI prototypes** — speech interfaces, conversational workflows, and tool-calling assistants
 
-### ShopMate — AI-enabled e-commerce platform
-A multi-role commerce experience with customer, admin, and delivery workflows. Includes product discovery, cart and order management, PayPal payments, delivery tracking, an AI shopping assistant, and a merchant copilot.
+## Selected client-style project work
 
-**Stack:** Next.js, Express, TypeScript, MongoDB, Redis, Gemini, PayPal, Cloudinary, Socket.IO, RabbitMQ
+The titles below describe the product and business problem each project demonstrates; repository names are retained in the source links.
+
+### E-commerce platform with AI shopping assistance
+A multi-role commerce application covering customer shopping, administration, and delivery workflows. Features include product discovery, cart and order management, PayPal payments, delivery tracking, an AI shopping assistant, and a merchant copilot.
+
+**Tech:** Next.js, Express, TypeScript, MongoDB, Redis, Gemini, PayPal, Cloudinary, Socket.IO, RabbitMQ
 
 - [Live storefront](https://ecommerce-q1ph.vercel.app)
-- [GitHub repository](https://github.com/ItsAbir005/ShopMate)
+- [Source code](https://github.com/ItsAbir005/ShopMate)
 - [API health](https://ecommerce-9y4y.onrender.com/api/health)
 
-### UXLens — privacy-first UX analytics
-A browser-based UX analytics project that identifies interaction signals such as dead clicks, repeated clicks, hesitation, and backtracking. Includes a React dashboard, an Express/PostgreSQL backend, an MCP server, and a browser voice assistant.
+### Privacy-first UX analytics & interaction insights
+A browser analytics tool that surfaces UX signals such as dead clicks, repeated clicks, hesitation, and backtracking. Includes a React dashboard, Express/PostgreSQL backend, MCP server, and browser voice assistant.
 
-**Stack:** Chrome Manifest V3, React, Vite, Express, PostgreSQL, Prisma, MCP SDK
+**Tech:** Chrome Manifest V3, React, Vite, Express, PostgreSQL, Prisma, MCP SDK
 
 - [Live dashboard](https://ux-lens-sooty.vercel.app)
 - [MCP endpoint](https://uxlens-mcp.onrender.com/mcp)
-- [GitHub repository](https://github.com/ItsAbir005/UXLens)
+- [Source code](https://github.com/ItsAbir005/UXLens)
 
-### Slooze — role-based food ordering
+### Role-based food ordering platform
 A food-ordering application with Admin, Manager, and Member roles, role-aware restaurant and payment visibility, and a GraphQL-powered backend.
 
-**Stack:** Next.js, NestJS, GraphQL, Apollo, Prisma, PostgreSQL, JWT
+**Tech:** Next.js, NestJS, GraphQL, Apollo, Prisma, PostgreSQL, JWT
 
 - [Live application](https://slooze-dusky.vercel.app)
-- [GitHub repository](https://github.com/ItsAbir005/Slooze)
+- [Source code](https://github.com/ItsAbir005/Slooze)
 
-### VoiceCare — voice-first appointment assistant prototype
-A conversational voice interface for exploring doctor appointment workflows, combining speech recognition, an LLM-driven assistant, tool calls, and text-to-speech. This is a prototype, not a production healthcare or medical-records system; its current data layer is in-memory.
+### Career development & recruitment platform
+A full-stack career platform for students, recruiters, and administrators. Its feature set includes job discovery, AI job matching, resume scoring, cover-letter generation, mock interviews, learning resources, recruiter dashboards, and hiring workflows.
 
-**Stack:** Python, FastAPI, WebSockets, Pipecat, Gemini, ElevenLabs
+**Tech:** React, Vite, Tailwind CSS, Express, TypeScript, Prisma, PostgreSQL, Gemini, JWT, Google OAuth
 
-- [GitHub repository](https://github.com/ItsAbir005/VoiceCare)
+- [Live platform](https://www.internhack.xyz)
+- [Source code](https://github.com/ItsAbir005/InternHack)
 
-### PTrade Tasks — task management backend
-A task-management project focused on secure backend fundamentals: JWT authentication, role-based access control, CRUD operations, Redis caching, API documentation, validation, and containerized development.
+### AI assessment & question-paper generator
+An application that helps educators create assignments and generate structured question papers with question types, difficulty levels, and answer keys. Long-running generation tasks are processed in the background, with real-time completion updates.
 
-**Stack:** Node.js, MongoDB, Redis, JWT, Joi, Swagger, Next.js, Docker
+**Tech:** Next.js, Express, TypeScript, MongoDB, Redis, BullMQ, Socket.IO, Google Gemini
 
-- [GitHub repository](https://github.com/ItsAbir005/primetrade)
+- [Source code](https://github.com/ItsAbir005/Veda)
 
-### GlobalTrend — task manager
-A lightweight task-management application with a React frontend and Express API. The current implementation uses in-memory storage, so it is best viewed as a small application/demo rather than a persistent production service.
+### Real-time notes workspace with AI assistance
+A notes application with user authentication, CRUD workflows, live synchronization, AI-generated summaries, note-aware AI chat, and browser voice input. The project is containerized with Docker.
 
-**Stack:** React, Vite, Express
+**Tech:** Python, Flask, MongoDB, Socket.IO, Gemini, JWT, Docker, Nginx
+
+- [Source code](https://github.com/ItsAbir005/Notes)
+
+### Voice-based appointment assistant prototype
+A conversational voice interface for exploring doctor appointment workflows, combining speech recognition, an LLM-driven assistant, tool calls, and text-to-speech. This is a prototype—not a production healthcare or medical-records system—and currently uses an in-memory data layer.
+
+**Tech:** Python, FastAPI, WebSockets, Pipecat, Gemini, ElevenLabs
+
+- [Source code](https://github.com/ItsAbir005/VoiceCare)
+
+### Secure task management API & dashboard
+A task-management project focused on backend fundamentals: JWT authentication, role-based access control, CRUD operations, Redis caching, API documentation, validation, and containerized development.
+
+**Tech:** Node.js, MongoDB, Redis, JWT, Joi, Swagger, Next.js, Docker
+
+- [Source code](https://github.com/ItsAbir005/primetrade)
+
+### AI design research synthesis agent
+A multi-agent workflow that transforms user-research notes into structured pain points, themes, and personas. Uses specialist agents in a sequential pipeline and includes input sanitization and prompt-injection-aware instructions.
+
+**Tech:** Python, Google Agent Development Kit, Gemini
+
+- [Source code](https://github.com/ItsAbir005/Agent)
+
+### AI music generation web application
+A Flask application that uses a trained LSTM model to generate note sequences, convert them into MIDI, and provide playback/download through a simple web interface. The trained model file must be supplied separately.
+
+**Tech:** Python, Flask, TensorFlow, Keras, music21, MIDI
+
+- [Source code](https://github.com/ItsAbir005/Sound_Generation)
+
+### Lightweight task management demo
+A small React and Express task-management application. Its current implementation uses in-memory storage, so it is best considered a demo rather than a persistent production service.
 
 - [Live application](https://global-trend-two.vercel.app)
-- [GitHub repository](https://github.com/ItsAbir005/GlobalTrend)
+- [Source code](https://github.com/ItsAbir005/GlobalTrend)
 
-## How I work
+## Problem-solving & coding profiles
 
-1. **Understand the goal** — clarify the users, workflows, and success criteria.
-2. **Design the solution** — choose a suitable architecture, data model, and integration approach.
-3. **Build in clear increments** — deliver usable features with maintainable code.
-4. **Validate and refine** — test key flows, address edge cases, and improve the experience.
+I regularly practice data structures and algorithms, primarily in C++, and participate in programming contests.
 
-## Let’s work together
+- **LeetCode:** 811 problems solved — 232 Easy, 499 Medium, 80 Hard; 756 solutions in C++. Contest rating: 1654 (peak: 1706), across 7 contests. 159-day maximum streak and 339 active days. 7 badges. *(Stats shared November 2026.)*
+  - [LeetCode profile](https://leetcode.com/u/Abir08/)
+- **Codeforces:** Peak rating shared: 1511 (Specialist).
+  - [Codeforces profile](https://codeforces.com/profile/maityabir040)
+- **GeeksforGeeks:**
+  - [GeeksforGeeks profile](https://www.geeksforgeeks.org/profile/abirma2scl)
 
-Have an idea for a web product, SaaS platform, AI integration, or e-commerce experience?
+## How I work with clients
+
+1. **Understand the outcome** — align on the business goal, users, scope, and priorities.
+2. **Plan the implementation** — agree on milestones, architecture, and integrations before building.
+3. **Build transparently** — share progress, surface trade-offs early, and keep the code maintainable.
+4. **Test and hand over** — validate important user flows and provide clear setup and handover notes.
+
+I value realistic timelines, clear scope, regular updates, and delivering software that solves the actual problem—not just writing code.
+
+## Start a project
+
+If you need a developer for a new product, an existing application, an AI feature, or a focused backend task, feel free to reach out.
 
 - [GitHub](https://github.com/ItsAbir005)
 - [Contra](https://contra.com/)
 
-*Project descriptions reflect the current repositories and demos. Availability and deployed services may change over time.*
+*Project descriptions summarize the linked repositories and demos. Some entries are prototypes or demos, as noted; deployed services and availability may change over time.*
