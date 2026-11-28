@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Abir Maity | Freelance Full-Stack Developer",
-  description: "Freelance Full-Stack Developer building AI-powered applications, SaaS platforms, e-commerce products and backend systems.",
+  title: "Abir Maity | Software Engineer & Problem Solver",
+  description: "Software Engineer and problem solver building thoughtful web applications, scalable backend systems, and practical AI-powered products.",
   openGraph: {
-    title: "Abir Maity | Freelance Full-Stack Developer",
-    description: "AI applications, SaaS, e-commerce and full-stack product development.",
+    title: "Abir Maity | Software Engineer & Problem Solver",
+    description: "Software engineering, problem solving, full-stack development, and practical AI integrations.",
     type: "website",
   },
 };
