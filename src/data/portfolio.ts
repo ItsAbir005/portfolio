@@ -47,6 +47,6 @@ export const socials = [
   { name: 'Codeforces', url: 'https://codeforces.com/profile/maityabir040' },
   { name: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/profile/abirma2scl' },
   { name: 'Email', url: 'mailto:abirmaity44@gmail.com' },
-  { name: 'Resume', url: 'https://drive.google.com/file/d/1Fdv3UyySopQND_cUD9zgMYtByuigzgNN/view?usp=drive_link' },
+  { name: 'Resume', url: 'https://drive.google.com/file/d/11sFbAKxSnyk8yp7SPSnQiVrBG3Xa1To9/view?usp=drive_link' },
 ];
 export const aboutSections = ['Education', 'Experience', 'Achievements', 'Contact', 'Services'];
