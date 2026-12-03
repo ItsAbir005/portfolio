@@ -14,7 +14,7 @@ export const projects = [
   { title: "Voice Appointment Assistant", category: "AI & SaaS", description: "A voice-first appointment workflow prototype combining speech recognition, LLM tool calls and text-to-speech. Uses in-memory data and is not a production healthcare system.", stack: ["Python", "FastAPI", "WebSockets", "Pipecat", "Gemini", "ElevenLabs"], repo: "https://github.com/ItsAbir005/VoiceCare", number: "07" },
   { title: "Secure Task Management API", category: "Backend", description: "A backend-focused task management solution with JWT authentication, role-based access, CRUD workflows, Redis caching, validation and API documentation.", stack: ["Node.js", "MongoDB", "Redis", "JWT", "Swagger", "Docker"], repo: "https://github.com/ItsAbir005/primetrade", number: "08" },
   { title: "AI Design Research Agent", category: "AI & SaaS", description: "A multi-agent workflow that turns interview notes into pain points, themes and personas through a sequential synthesis pipeline.", stack: ["Python", "Google ADK", "Gemini"], repo: "https://github.com/ItsAbir005/Agent", number: "09" },
-  { title: "AI Music Generation", category: "AI & SaaS", description: "A web application that generates note sequences with an LSTM model and converts the output into downloadable MIDI files. Requires a separately supplied trained model.", stack: ["Python", "Flask", "TensorFlow", "Keras", "music21"], repo: "https://github.com/ItsAbir005/Sound_Generation", number: "10" },
+  { title: "Bach Chorale Generation Study", category: "Data & ML", description: "A reproducible comparison of an n-gram baseline, an LSTM and a Transformer on 351 Bach chorales, scored by held-out perplexity and music-theory metrics (voice crossings, parallel fifths and octaves) on 300 generated pieces per model.", stack: ["Python", "PyTorch", "music21"], repo: "https://github.com/ItsAbir005/Sound_Generation", live: "https://www.kaggle.com/code/abmaity/bach-chorale-generation", number: "10" },
   { title: "Olympic Data Exploration", category: "Data & ML", description: "Exploratory analysis of historical Olympic athlete and event data to surface participation and performance patterns.", stack: ["Python", "Data Analysis", "Pandas"], repo: "https://github.com/ItsAbir005/Olympic_analysis", number: "11" },
   { title: "Laptop Price Prediction", category: "Data & ML", description: "A machine-learning project exploring laptop specifications and price prediction.", stack: ["Python", "Machine Learning"], repo: "https://github.com/ItsAbir005/Laptop_price_prediction", number: "12" },
 ];
@@ -33,17 +33,16 @@ export const skills = ["JavaScript", "TypeScript", "Python", "C++", "React", "Ne
 
 export type World = "home" | "work" | "skills" | "about";
 export const extraProjects = [
-  { title: 'Task Management System', category: 'Full-stack', description: 'A full-stack task and workflow management platform designed to handle team collaboration, task tracking, and productivity optimization.', stack: ['React', 'Node.js', 'Express', 'MongoDB'], repo: 'https://github.com/ItsAbir005/Task_management', number: '13' },
-  { title: 'E-Commerce Platform', category: 'E-commerce', description: 'A scalable e-commerce application featuring product listings, cart system, authentication, and order handling.', stack: ['React', 'Node.js', 'Express', 'MongoDB'], repo: 'https://github.com/ItsAbir005/Ecommerce', number: '14' },
+  { title: 'Nexora: Multi-Tenant HR & Task Platform', category: 'Full-stack', description: 'A multi-tenant HR and task management platform with PostgreSQL row-level security for tenant isolation, an audit log, Zod validation, real-time updates over Socket.IO, Stripe billing and a GitHub Actions CI pipeline.', stack: ['React', 'Express', 'PostgreSQL', 'Prisma', 'Socket.IO', 'TypeScript'], repo: 'https://github.com/ItsAbir005/Nexora', live: 'https://task-management-rouge-rho.vercel.app/', number: '13' },
+  { title: 'Parkinson’s EEG: Visibility-Graph VFR', category: 'Data & ML', description: 'Resting-EEG Parkinson’s classification. Found that 131 of 149 recordings in one dataset were copies of another (an AUC of 1.000 was a leak), then re-evaluated person-wise on 311 people: AUC 0.64 (95% CI 0.58–0.71).', stack: ['Python', 'PyTorch', 'MNE', 'Graph signals'], repo: 'https://github.com/ItsAbir005/Parkinson-EEG-VFR', live: 'https://www.kaggle.com/code/abmaity/parkinson-research1', number: '14' },
   { title: 'Lightweight Task Management Demo', category: 'Full-stack', description: 'A small React and Express task-management application. Uses in-memory storage and is a demo rather than a persistent production service.', stack: ['React', 'Express'], live: 'https://global-trend-two.vercel.app', repo: 'https://github.com/ItsAbir005/GlobalTrend', number: '15' },
 ];
 export const allProjects = [...projects, ...extraProjects];
-export const allSkills = [...skills, 'OAuth', 'Machine Learning', 'Deep Learning'];
+export const allSkills = [...skills, 'OAuth', 'Machine Learning', 'Deep Learning', 'PyTorch'];
 export const socials = [
   { name: 'GitHub', url: 'https://github.com/ItsAbir005' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/abir-maity-79b2433a3/' },
   { name: 'X / Twitter', url: 'https://x.com/maity42389' },
-  { name: 'Contra', url: 'https://contra.com/' },
   { name: 'LeetCode', url: 'https://leetcode.com/u/Abir08/' },
   { name: 'Codeforces', url: 'https://codeforces.com/profile/maityabir040' },
   { name: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/profile/abirma2scl' },

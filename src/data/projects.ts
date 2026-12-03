@@ -6,7 +6,7 @@ export const projects: Project[] = [
     description: 'A full-stack task and workflow management platform designed to handle team collaboration, task tracking, and productivity optimization.',
     category: ['Full-Stack', 'Productivity'],
     technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
-    link: 'https://github.com/ItsAbir005/Task_management',
+    link: 'https://github.com/ItsAbir005/Nexora',
   },
   {
     title: 'E-Commerce Platform',
